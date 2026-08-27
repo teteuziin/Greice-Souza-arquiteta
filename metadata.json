@@ -1,0 +1,6 @@
+{
+  "name": "Greice Souza | Arquitetura de Interiores",
+  "description": "Casas sofisticadas com alma e intenção. Arquitetura, interiores e produção conduzidos da concepção à curadoria final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
